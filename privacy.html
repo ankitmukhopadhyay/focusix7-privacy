@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Focusix7</title>
+  <meta name="description" content="Privacy policy for the Focusix7 Android app.">
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   Oxygen, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+      line-height: 1.6;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 80px;
+      color: #1a1a2a;
+      background: #f7f7fb;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8f0; background: #100620; }
+      header { border-bottom-color: #3a2a5a; }
+      h2 { color: #ff7a4a; }
+      .updated { color: #888; }
+      strong { color: #ffb86c; }
+      a { color: #00d4ff; }
+    }
+    header {
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    h2 {
+      font-size: 20px;
+      margin-top: 32px;
+      color: #c84a3a;
+      border-left: 4px solid currentColor;
+      padding-left: 10px;
+    }
+    h3 { font-size: 16px; margin-top: 20px; }
+    .updated { color: #555; font-size: 14px; }
+    ul { padding-left: 22px; }
+    li { margin: 6px 0; }
+    code {
+      background: rgba(127, 127, 127, 0.15);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+    .summary {
+      background: rgba(0, 212, 255, 0.08);
+      border: 1px solid rgba(0, 212, 255, 0.3);
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Focusix7 &mdash; Last updated: 10 June 2026</div>
+</header>
+
+<div class="summary">
+  <strong>TL;DR:</strong> Focusix7 does not collect, store, transmit, sell, or share
+  any personal data. Nothing leaves your device. No accounts, no tracking, no ads.
+</div>
+
+<h2>1. Who we are</h2>
+<p>
+  This Privacy Policy applies to the <strong>Focusix7</strong> Android application
+  ("the app", "we", "us") published on Google Play under the package name
+  <code>io.focusix7.app</code>. Focusix7 is a single-developer hobby project that
+  helps users stay focused by gamifying time spent without distractions.
+</p>
+
+<h2>2. Data we collect</h2>
+<p>
+  <strong>We collect nothing.</strong> The app has no analytics, no telemetry,
+  no crash reporting, no advertising IDs, and no backend server. It does not
+  ask for your name, email, location, contacts, photos, microphone, camera,
+  or any other identifying or sensitive information.
+</p>
+<p>
+  All app data &mdash; your focus history, brain cells, aura, owned outfits,
+  hero name, theme choice, and unblock list &mdash; is stored
+  <strong>locally on your device only</strong>, using the standard Android
+  browser <code>localStorage</code> mechanism and a private
+  <code>SharedPreferences</code> file. Uninstalling the app removes all of it.
+</p>
+
+<h2>3. Permissions the app requests</h2>
+<p>
+  Focusix7 requests the following Android permissions. Each is used solely for
+  the feature described, and no data collected via these permissions ever leaves
+  your device.
+</p>
+
+<h3>Accessibility Service (FocusBlockerService)</h3>
+<ul>
+  <li>
+    <strong>What it does:</strong> Detects when you switch foreground apps
+    during a focus session so the app can show the &ldquo;back to Focusix7&rdquo;
+    overlay when a non-allowed app comes to the front.
+  </li>
+  <li>
+    <strong>What it sees:</strong> The package name of the app you just opened
+    (e.g. <code>com.instagram.android</code>) and whether you returned to
+    Focusix7.
+  </li>
+  <li>
+    <strong>What it does NOT do:</strong> Read screen contents, capture text,
+    record audio, take screenshots, or transmit anything off-device. All app
+    package data stays on your phone and is discarded the moment the focus
+    session ends.
+  </li>
+  <li>
+    <strong>You're always in control:</strong> You can revoke this permission
+    any time in Android Settings &rarr; Accessibility. The app will work, but
+    the focus lock won&rsquo;t enforce.
+  </li>
+</ul>
+
+<h3>Display over other apps (SYSTEM_ALERT_WINDOW)</h3>
+<ul>
+  <li>Used solely to render the &ldquo;back to Focusix7&rdquo; overlay when
+    you open a blocked app during focus.</li>
+  <li>The overlay is local UI &mdash; no network calls, no data transmitted.</li>
+</ul>
+
+<h3>Foreground service + notifications</h3>
+<ul>
+  <li>Posts a sticky notification during an active focus session so Android
+    doesn&rsquo;t kill the app in the background.</li>
+  <li>You can dismiss the notification once the session ends; we never push
+    promotional notifications.</li>
+</ul>
+
+<h3>Query installed apps (QUERY_ALL_PACKAGES)</h3>
+<ul>
+  <li>
+    Used solely to populate the in-app &ldquo;Allowed apps&rdquo; picker so you
+    can choose which apps remain accessible during focus.
+  </li>
+  <li>
+    The installed-apps list is read on-device, displayed only to you, and never
+    uploaded, logged, or sent anywhere.
+  </li>
+</ul>
+
+<h3>Wake Lock + Vibrate</h3>
+<ul>
+  <li>Wake Lock keeps the screen alive during a focus session if you choose
+    that option.</li>
+  <li>Vibrate provides haptic feedback on session events.</li>
+</ul>
+
+<h3>Internet</h3>
+<ul>
+  <li>The Android &ldquo;INTERNET&rdquo; permission is declared because the
+    Capacitor web-view runtime requires it for compliance. However,
+    <strong>the app makes no outbound network requests</strong>. The web UI
+    is bundled inside the APK and loads entirely from local files. You can
+    verify by running the app in airplane mode &mdash; every feature works.</li>
+</ul>
+
+<h2>4. Children&rsquo;s privacy</h2>
+<p>
+  The app does not knowingly collect any data from anyone, including children.
+  The Play Store age rating is <em>Everyone</em>. The target audience is 13+.
+</p>
+
+<h2>5. Third-party services</h2>
+<p>
+  Focusix7 does not integrate any third-party SDKs &mdash; no Firebase, no
+  Google Analytics, no Crashlytics, no AdMob, no social-login. Google Fonts
+  (Fredoka and Nunito) are bundled inside the APK as local font files; the app
+  does not fetch them from Google&rsquo;s servers at runtime.
+</p>
+
+<h2>6. Your data, your control</h2>
+<ul>
+  <li>
+    <strong>View your data:</strong> Everything stored is visible directly in
+    the app &mdash; your wallet, owned items, focus stats, hero name.
+  </li>
+  <li>
+    <strong>Reset your data:</strong> Go to the Hero screen &rarr; Reset All
+    Progress. This wipes everything immediately.
+  </li>
+  <li>
+    <strong>Delete everything:</strong> Uninstall Focusix7. All
+    <code>localStorage</code> and <code>SharedPreferences</code> data is
+    removed by Android automatically.
+  </li>
+</ul>
+
+<h2>7. Changes to this policy</h2>
+<p>
+  If the app&rsquo;s data practices ever change (they won&rsquo;t without good
+  reason), this page will be updated with a new &ldquo;Last updated&rdquo;
+  date. Material changes will also be summarised in the app&rsquo;s release notes
+  on Google Play.
+</p>
+
+<h2>8. Contact</h2>
+<p>
+  Questions, concerns, or just want to say hi about the app?
+  <br>
+  &mdash; Email: <a href="mailto:muxdevint@gmail.com">muxdevint@gmail.com</a>
+</p>
+
+<footer>
+  &copy; 2026 Focusix7. This privacy policy is provided in good faith. No part
+  of the app communicates personal data to any third party.
+</footer>
+
+</body>
+</html>
